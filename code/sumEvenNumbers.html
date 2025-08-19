@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum of the 1st n Even Numbers</title>
+</head>
+<body>
+
+  <h2>Sum of the 1st n Even Numbers</h2>
+
+  <label>Enter value of n (Even Numbers): </label>
+  <input type="number" id="evenInput">
+
+  <button onclick="sumEvenNumbers()">Calculate</button>
+
+  <p id="evenResult"></p>
+
+  <script>
+    function sumEvenNumbers() {
+      let n = parseInt(document.getElementById("evenInput").value);
+      let sum = 0;
+
+      // loop to add first n even numbers
+      for (let i = 1; i <= n; i++) {
+        sum += 2 * i;
+      }
+
+      document.getElementById("evenResult").innerHTML =
+        "Sum of first " + n + " even numbers = " + sum;
+    }
+  </script>
+
+</body>
+</html>

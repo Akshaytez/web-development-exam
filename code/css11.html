@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Example</title>
+  <style>
+    /* (i) Paint background grey */
+    body {
+      background-color: grey;
+      background-image: url("submarine.jpg"); /* (ii) Add submarine background */
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      color: black;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;  /* (vi) Line spacing */
+    }
+
+    /* (iii) Sidebar yellow */
+    .sidebar {
+      background-color: yellow;
+      padding: 10px;
+      width: 200px;
+    }
+
+    /* (iii) Different span colors */
+    .red-span { color: red; }
+    .blue-span { color: blue; }
+    .green-span { color: green; }
+
+    /* (iv) Artist h1 uppercase */
+    h1.artist {
+      text-transform: uppercase;
+    }
+
+    /* (v) Title h2 capitalize first letter */
+    h2.title {
+      text-transform: capitalize;
+    }
+
+    /* (vii) Letter spacing for spans of class instruction */
+    .instruction {
+      letter-spacing: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h1 class="artist">Artist Name</h1>
+    <h2 class="title">song title here</h2>
+    
+    <p>
+      This is a <span class="red-span">Red Text</span>, 
+      <span class="blue-span">Blue Text</span>, 
+      and <span class="green-span">Green Text</span>.
+    </p>
+
+    <p class="instruction">Follow these steps carefully</p>
+  </div>
+
+</body>
+</html>

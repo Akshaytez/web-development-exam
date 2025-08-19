@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sum of even numbers</title>
+    </head>
+    <body>
+        <label for="numbers">Enter a number:</label>
+        <input type="number" id="numbers" name="numbers" required>
+        <button id="calculate" onclick="calculate()">Calculate</button>
+        <p id="result"></p>
+
+        <script>
+            function calculate() {
+                // Get user input and convert to integer
+                let num = parseInt(document.getElementById("numbers").value);
+                
+                // Validate input
+                if (isNaN(num) || num < 1) {
+                    document.getElementById("result").innerHTML = "Please enter a positive number!";
+                    return;
+                }
+                
+                let sum = 0;
+                // Calculate sum of first 'num' even numbers
+                for(let i = 1; i <= num; i++) {
+                    sum += 2 * i;
+                }
+                
+                // Display result
+                document.getElementById("result").innerHTML = `Sum of first ${num} even numbers: ${sum}`;
+            }
+        </script>
+        
+    </body>
+</html>

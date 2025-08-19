@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Example</title>
+</head>
+<body>
+
+  <!-- Example element -->
+  <div id="container"></div>
+
+  <script>
+    // 1. Get element by ID
+    let container = document.getElementById("container");
+
+    // 2. Create text node
+    let textNode = document.createTextNode("Hello, this is DOM Example!");
+
+    // 3. Append child (text inside container)
+    container.appendChild(textNode);
+
+    // 4. Parent node
+    let parent = container.parentNode;
+    console.log("Parent of container is:", parent.nodeName);
+  </script>
+
+</body>
+</html>

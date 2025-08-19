@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple E-Learning Registration Form</title>
+</head>
+<body>
+
+    <h2>E-Learning Registration Form</h2>
+
+    <form>
+
+        <!-- Text box -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <!-- Date picker -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <!-- Radio buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male"> Male<br>
+        <input type="radio" id="female" name="gender" value="female"> Female<br>
+        <input type="radio" id="other" name="gender" value="other"> Other<br><br>
+
+        <!-- Checkbox -->
+        <label>Interests:</label><br>
+        <input type="checkbox" id="coding" name="interest" value="coding"> Coding<br>
+        <input type="checkbox" id="design" name="interest" value="design"> Design<br>
+        <input type="checkbox" id="ai" name="interest" value="ai"> Artificial Intelligence<br><br>
+
+        <!-- Drop-down -->
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="">--Choose a course--</option>
+            <option value="html">HTML Basics</option>
+            <option value="css">CSS Styling</option>
+            <option value="js">JavaScript</option>
+            <option value="python">Python</option>
+        </select><br><br>
+
+        <!-- Submit button -->
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+</html>

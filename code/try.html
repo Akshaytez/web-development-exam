@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Course Register</title>
+    </head>
+    <body>
+        <h1>Course Selection</h1>
+        <fieldset>
+            <label for="full name">Full name</label><br>
+            <input type="text" id="full name" name="full name" required><br><br>
+            <label for="mail">Email</label><br>
+            <input type="text" id="mail" name="mail" required><br><br>
+            <label for="password">password</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+            <lable type="Date of Birth">DOB</lable><br>
+            <input type="date" id="date" name="date"><br><br>
+        </fieldset>
+        <fieldset>
+            <h2>Course selection</h2>
+            <Label>Select course</Label><br>
+            <select id="course" name="course">
+                <option value="course1">HTML</option>
+                <option value="course2">ML</option>
+                <option value="course3">both</option>
+            </select><br><br>
+            <label for="mode">Mode of learning:</label><br>
+            <input type="radio" id="online" name="mode" value="online" checked>
+            <label for="online">Online</label><br>
+            <input type="radio" id="offline" name="mode" value="offline">
+            <label for="offline">Offline</label><br>
+            <input type="checkbox" id="newsletter" name="newsletter" checked>
+            <label for="newsletter">Sub to your newsletter</label><br>
+            <input type="checkbox" id="terms" name="terms" checked>
+            <label for="terms">T&C</label>
+        </fieldset>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form"><br><br>
+    </body>
+</html>

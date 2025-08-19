@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4-Digit Number Validator</title>
+</head>
+<body>
+    <h1>4-Digit Number Validator</h1>
+    <p>Enter a 4-digit number that meets these criteria:</p>
+    <ul>
+        <li>No zero as the first digit</li>
+        <li>Digits must be in ascending order</li>
+    </ul>
+    
+    <input type="text" id="numberInput" maxlength="4" placeholder="Enter 4-digit number">
+    <button onclick="validateNumber()">Validate</button>
+    
+    <p id="result"></p>
+
+    <script>
+        function validateNumber() {
+            const input = document.getElementById('numberInput').value;
+            const resultElement = document.getElementById('result');
+            
+            // Reset result
+            resultElement.textContent = '';
+            resultElement.style.color = 'black';
+            
+            // Check if input is exactly 4 digits
+            if (!/^\d{4}$/.test(input)) {
+                resultElement.textContent = 'Please enter exactly 4 digits.';
+                resultElement.style.color = 'red';
+                return;
+            }
+            
+            // Check if first digit is zero
+            if (input[0] === '0') {
+                resultElement.textContent = 'First digit cannot be zero.';
+                resultElement.style.color = 'red';
+                return;
+            }
+            
+            // Check if digits are in ascending order
+            let isValid = true;
+            for (let i = 0; i < input.length - 1; i++) {
+                if (input[i] >= input[i+1]) {
+                    isValid = false;
+                    break;
+                }
+            }
+            
+            if (isValid) {
+                resultElement.textContent = 'Valid number! The digits are in ascending order.';
+                resultElement.style.color = 'green';
+            } else {
+                resultElement.textContent = 'Invalid number. Digits must be in ascending order.';
+                resultElement.style.color = 'red';
+            }
+        }
+    </script>
+</body>
+</html>
